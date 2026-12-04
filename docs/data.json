@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-03T00:47:33+0000",
+ "generated_at": "2026-12-04T03:24:30+0000",
  "source_repo": "hrk666666/firmware-archives-public",
  "device_count": 58,
- "release_count": 119,
- "asset_count": 273,
+ "release_count": 120,
+ "asset_count": 275,
  "devices": [
   {
    "code": "mijia.watch.m69",
@@ -2679,6 +2679,27 @@
    "confirmed": true,
    "note": "",
    "releases": [
+    {
+     "version": "v4.103.055",
+     "notes": "• 欢迎使用Xiaomi Watch S5 46mm，感谢您的支持！本次更新带来了小米澎湃OS 4.0 新的体验，我们强烈推荐您升级此版本。本次版本升级新增多个功能，升级资源较大，整体升级时间较长，请耐心等待。\n• 更新日志：\n• 活力圆环全新升级。\n• 新增 Siri 互联功能，连接 iPhone 后可直接唤起 Siri 语音对话。\n• 新增 iPhone 快捷指令，连接 iPhone 后可一键操控手表，快速开关勿扰、省电、抬腕亮屏，或一键启动运动。\n• 新增健康摘要应用。\n• 车互联新增支持澎程系列车型。\n• 新增喝彩模式。\n• 支付宝新增免确认支付功能。",
+     "full": [
+      {
+       "file": "miwear.watch.p62_v4.103.055_full_477156f2.bin",
+       "size": 307007471,
+       "hash": "477156f2",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.p62-v4.103.055-34d58218/miwear.watch.p62_v4.103.055_full_477156f2.bin"
+      }
+     ],
+     "incrementals": [
+      {
+       "from": "v3.102.036",
+       "file": "miwear.watch.p62_v4.103.055_from_v3.102.036_incremental_9014c0eb.bin",
+       "size": 186657417,
+       "hash": "9014c0eb",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.p62-v4.103.055-34d58218/miwear.watch.p62_v4.103.055_from_v3.102.036_incremental_9014c0eb.bin"
+      }
+     ]
+    },
     {
      "version": "v3.102.036",
      "notes": "• 欢迎使用Xiaomi Watch S5 46mm，感谢您的支持！为了一些必要的设备体验优化，我们强烈推荐您升级此版本。\n• 更新日志：\n• 修复使用 WLAN 功能低概率出现自动重启问题。",
