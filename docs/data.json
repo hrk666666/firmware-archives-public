@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-04T03:24:30+0000",
+ "generated_at": "2026-12-05T10:58:38+0000",
  "source_repo": "hrk666666/firmware-archives-public",
  "device_count": 58,
- "release_count": 120,
- "asset_count": 275,
+ "release_count": 121,
+ "asset_count": 277,
  "devices": [
   {
    "code": "mijia.watch.m69",
@@ -2888,6 +2888,27 @@
    "confirmed": false,
    "note": "未知设备（未在对照表）",
    "releases": [
+    {
+     "version": "v4.101.038",
+     "notes": "• 欢迎使用 Xiaomi Watch S5，感谢您的支持与信赖。为了让您享受更卓越的体验，我们诚挚推荐您升级至最新版本。升级可能需要较长时间，请您耐心等待。\n• 新增融合设备中心米家品类及手动控制，提升多设备联动体验；（手机米家 App 请更新至 11.9.601 版本后支持）\n• 新增融合设备中心小米澎程系列控车功能，支持空调、座椅及音乐控制，提升用车控制体验；\n• 新增自由佩戴选择，支持左右手佩戴方向切换；\n• 优化智能运动推荐文案，表达更清晰易懂；\n• 修复已知问题，运行稳定性全面提升，使用体验更流畅可靠。",
+     "full": [
+      {
+       "file": "miwear.watch.q63_v4.101.038_full_a6337948.bin",
+       "size": 381331984,
+       "hash": "a6337948",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.q63-v4.101.038-88f68fc2/miwear.watch.q63_v4.101.038_full_a6337948.bin"
+      }
+     ],
+     "incrementals": [
+      {
+       "from": "v4.100.188",
+       "file": "miwear.watch.q63_v4.101.038_from_v4.100.188_incremental_f6512e8d.bin",
+       "size": 42457487,
+       "hash": "f6512e8d",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.q63-v4.101.038-88f68fc2/miwear.watch.q63_v4.101.038_from_v4.100.188_incremental_f6512e8d.bin"
+      }
+     ]
+    },
     {
      "version": "v4.101.026",
      "notes": "• 欢迎使用 Xiaomi Watch S5，感谢您的支持与信赖。为了让您享受更卓越的体验，我们诚挚推荐您升级至最新版本。升级可能需要较长时间，请您耐心等待。\n• 修复已知问题，运行稳定性全面提升，使用体验更流畅可靠。",
