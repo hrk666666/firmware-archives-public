@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-14T17:47:14+0000",
+ "generated_at": "2026-12-15T21:56:10+0000",
  "source_repo": "hrk666666/firmware-archives-public",
- "device_count": 58,
- "release_count": 121,
- "asset_count": 277,
+ "device_count": 59,
+ "release_count": 126,
+ "asset_count": 290,
  "devices": [
   {
    "code": "mijia.watch.m69",
@@ -403,6 +403,27 @@
    "confirmed": true,
    "note": "",
    "releases": [
+    {
+     "version": "v4.103.053",
+     "notes": "• 欢迎使用小米手环10 Pro，感谢您的支持！为了一些必要的设备体验优化，我们强烈推荐您升级此版本。\n• 全新的小米澎湃OS 4.0 视觉升级。\n• 支付宝新增免确认支付功能。\n• 运动结束提醒体验优化。\n• 健康研究空间不足新增同步提示。\n• 支持萌宠表盘，4 只小萌宠住进表盘市场，抬腕就能撸。",
+     "full": [
+      {
+       "file": "miwear.watch.p67cn_v4.103.053_full_4df172ed.bin",
+       "size": 111771847,
+       "hash": "4df172ed",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.p67cn-v4.103.053-48749a58/miwear.watch.p67cn_v4.103.053_full_4df172ed.bin"
+      }
+     ],
+     "incrementals": [
+      {
+       "from": "v3.101.043",
+       "file": "miwear.watch.p67cn_v4.103.053_from_v3.101.043_incremental_aa6f7eb4.bin",
+       "size": 72188378,
+       "hash": "aa6f7eb4",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.p67cn-v4.103.053-48749a58/miwear.watch.p67cn_v4.103.053_from_v3.101.043_incremental_aa6f7eb4.bin"
+      }
+     ]
+    },
     {
      "version": "v3.101.043",
      "notes": "• 欢迎使用小米手环10 Pro，感谢您的支持！为了一些必要的设备体验优化，我们强烈推荐您升级此版本。\n• 优化了部分文案。\n• 运动结束提醒现已支持所有运动类型。\n• 优化心率监测准确性及睡眠 HRV 功耗。\n• 新增支持垂腕时通知设置，针对消息通知做相应隐私保护。\n• 提升手环解锁 HyperOS 手机的安全性。\n• 融合设备中心适配更多设备。\n• 新增 NFC 公交卡支持的城市。\n• 修复了部分已知 BUG 问题。",
@@ -884,6 +905,34 @@
    "note": "官方欢迎语：Xiaomi Smart Band 11",
    "releases": [
     {
+     "version": "v4.100.211",
+     "notes": "• 欢迎使用 Xiaomi Smart Band 11，感谢您的支持。为了提升体验，我们推荐您升级至此版本。本次版本升级新增多个功能，升级资源较大，整体升级时间较长，请耐心等待。\n• 更新日志：\n• “焦点通知”支持更多接入场景，优化通知红点显示逻辑；\n• 优化游戏模式，提升使用体验；\n• 优化卡路里计算算法，监测更精准；\n• 更新 OS 4.0 应用图标；\n• 修复已知问题，增强系统稳定性，改善用户体验。",
+     "full": [
+      {
+       "file": "miwear.watch.q66cn_v4.100.211_full_ccb3eabf.bin",
+       "size": 66960050,
+       "hash": "ccb3eabf",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.q66cn-v4.100.211-d5339ff7/miwear.watch.q66cn_v4.100.211_full_ccb3eabf.bin"
+      }
+     ],
+     "incrementals": [
+      {
+       "from": "v4.100.179",
+       "file": "miwear.watch.q66cn_v4.100.211_from_v4.100.179_incremental_67775135.bin",
+       "size": 10364757,
+       "hash": "67775135",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.q66cn-v4.100.211-d5339ff7/miwear.watch.q66cn_v4.100.211_from_v4.100.179_incremental_67775135.bin"
+      },
+      {
+       "from": "v4.100.156",
+       "file": "miwear.watch.q66cn_v4.100.211_from_v4.100.156_incremental_5a6bdead.bin",
+       "size": 10689759,
+       "hash": "5a6bdead",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.q66cn-v4.100.211-d5339ff7/miwear.watch.q66cn_v4.100.211_from_v4.100.156_incremental_5a6bdead.bin"
+      }
+     ]
+    },
+    {
      "version": "v4.100.179",
      "notes": "• 欢迎使用 Xiaomi Smart Band 11，感谢您的支持。为了提升体验，我们推荐您升级至此版本。本次版本升级新增多个功能，升级资源较大，整体升级时间较长，请耐心等待。\n• 更新日志：\n• 修复已知问题，增强系统稳定性，改善用户体验。",
      "full": [
@@ -942,6 +991,41 @@
    "note": "官方欢迎语：Xiaomi Smart Band 11",
    "releases": [
     {
+     "version": "v4.100.211",
+     "notes": "• 欢迎使用 Xiaomi Smart Band 11，感谢您的支持。为了提升体验，我们推荐您升级至此版本。本次版本升级新增多个功能，升级资源较大，整体升级时间较长，请耐心等待。\n• 更新日志：\n• “焦点通知”支持更多接入场景，优化通知红点显示逻辑；\n• 优化游戏模式，提升使用体验；\n• 优化卡路里计算算法，监测更精准；\n• 更新 OS 4.0 应用图标；\n• 修复已知问题，增强系统稳定性，改善用户体验。",
+     "full": [
+      {
+       "file": "miwear.watch.q66nfc_v4.100.211_full_ccb3eabf.bin",
+       "size": 66960050,
+       "hash": "ccb3eabf",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.q66nfc-v4.100.211-4ef26795/miwear.watch.q66nfc_v4.100.211_full_ccb3eabf.bin"
+      }
+     ],
+     "incrementals": [
+      {
+       "from": "v4.100.179",
+       "file": "miwear.watch.q66nfc_v4.100.211_from_v4.100.179_incremental_67775135.bin",
+       "size": 10364757,
+       "hash": "67775135",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.q66nfc-v4.100.211-4ef26795/miwear.watch.q66nfc_v4.100.211_from_v4.100.179_incremental_67775135.bin"
+      },
+      {
+       "from": "v4.100.156",
+       "file": "miwear.watch.q66nfc_v4.100.211_from_v4.100.156_incremental_5a6bdead.bin",
+       "size": 10689759,
+       "hash": "5a6bdead",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.q66nfc-v4.100.211-4ef26795/miwear.watch.q66nfc_v4.100.211_from_v4.100.156_incremental_5a6bdead.bin"
+      },
+      {
+       "from": "v4.100.139",
+       "file": "miwear.watch.q66nfc_v4.100.211_from_v4.100.139_incremental_b9a87211.bin",
+       "size": 10717304,
+       "hash": "b9a87211",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.q66nfc-v4.100.211-4ef26795/miwear.watch.q66nfc_v4.100.211_from_v4.100.139_incremental_b9a87211.bin"
+      }
+     ]
+    },
+    {
      "version": "v4.100.179",
      "notes": "• 欢迎使用 Xiaomi Smart Band 11，感谢您的支持。为了提升体验，我们推荐您升级至此版本。本次版本升级新增多个功能，升级资源较大，整体升级时间较长，请耐心等待。\n• 更新日志：\n• 修复已知问题，增强系统稳定性，改善用户体验。",
      "full": [
@@ -997,6 +1081,27 @@
    "confirmed": true,
    "note": "官方欢迎语：Xiaomi Smart Band 11",
    "releases": [
+    {
+     "version": "v4.100.211",
+     "notes": "• 欢迎使用 Xiaomi Smart Band 11，感谢您的支持。为了提升体验，我们推荐您升级至此版本。本次版本升级新增多个功能，升级资源较大，整体升级时间较长，请耐心等待。\n• 更新日志：\n• “焦点通知”支持更多接入场景，优化通知红点显示逻辑；\n• 优化游戏模式，提升使用体验；\n• 优化卡路里计算算法，监测更精准；\n• 更新 OS 4.0 应用图标；\n• 修复已知问题，增强系统稳定性，改善用户体验。",
+     "full": [
+      {
+       "file": "miwear.watch.q66tc_v4.100.211_full_ccb3eabf.bin",
+       "size": 66960050,
+       "hash": "ccb3eabf",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.q66tc-v4.100.211-17342f0e/miwear.watch.q66tc_v4.100.211_full_ccb3eabf.bin"
+      }
+     ],
+     "incrementals": [
+      {
+       "from": "v4.100.179",
+       "file": "miwear.watch.q66tc_v4.100.211_from_v4.100.179_incremental_67775135.bin",
+       "size": 10364757,
+       "hash": "67775135",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.q66tc-v4.100.211-17342f0e/miwear.watch.q66tc_v4.100.211_from_v4.100.179_incremental_67775135.bin"
+      }
+     ]
+    },
     {
      "version": "v4.100.188",
      "notes": "• 欢迎使用 Xiaomi Smart Band 11，感谢您的支持。为了提升体验，我们推荐您升级至此版本。本次版本升级新增多个功能，升级资源较大，整体升级时间较长，请耐心等待。\n• 更新日志：\n• “焦点通知”支持更多接入场景，优化通知红点显示逻辑；\n• 优化游戏模式，提升使用体验；\n• 优化卡路里计算算法，监测更精准；\n• 更新 OS 4.0 应用图标；\n• 修复已知问题，增强系统稳定性，改善用户体验。",
@@ -2991,6 +3096,36 @@
        "size": 15243200,
        "hash": "cd3cca09",
        "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.q66u-v4.100.139-87ee40ed/miwear.watch.q66u_v4.100.139_from_v4.100.108_incremental_cd3cca09.bin"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "miwear.watch.q66ys",
+   "name": "miwear.watch.q66ys",
+   "category": "other",
+   "confirmed": false,
+   "note": "未知设备（未在对照表）",
+   "releases": [
+    {
+     "version": "v4.100.230",
+     "notes": "• 欢迎使用 Xiaomi Smart Band 11，感谢您的支持。为了提升体验，我们推荐您升级至此版本。本次版本升级新增多个功能，升级资源较大，整体升级时间较长，请耐心等待。\n• 更新日志：\n• 优化配对动效，提升用户体验。",
+     "full": [
+      {
+       "file": "miwear.watch.q66ys_v4.100.230_full_8935222e.bin",
+       "size": 73546641,
+       "hash": "8935222e",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.q66ys-v4.100.230-2cf807df/miwear.watch.q66ys_v4.100.230_full_8935222e.bin"
+      }
+     ],
+     "incrementals": [
+      {
+       "from": "v4.100.229",
+       "file": "miwear.watch.q66ys_v4.100.230_from_v4.100.229_incremental_ea994c69.bin",
+       "size": 2514086,
+       "hash": "ea994c69",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.q66ys-v4.100.230-2cf807df/miwear.watch.q66ys_v4.100.230_from_v4.100.229_incremental_ea994c69.bin"
       }
      ]
     }
