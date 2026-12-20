@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-19T08:16:06+0000",
+ "generated_at": "2026-12-20T08:31:11+0000",
  "source_repo": "hrk666666/firmware-archives-public",
- "device_count": 59,
- "release_count": 128,
- "asset_count": 294,
+ "device_count": 60,
+ "release_count": 129,
+ "asset_count": 295,
  "devices": [
   {
    "code": "mijia.watch.m69",
@@ -3086,6 +3086,28 @@
        "size": 381398826,
        "hash": "4eabac72",
        "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.q63-v4.101.020-8b0f3f08/miwear.watch.q63_v4.101.020_full_4eabac72.bin"
+      }
+     ],
+     "incrementals": []
+    }
+   ]
+  },
+  {
+   "code": "miwear.watch.q65",
+   "name": "miwear.watch.q65",
+   "category": "other",
+   "confirmed": false,
+   "note": "未知设备（未在对照表）",
+   "releases": [
+    {
+     "version": "v4.100.121",
+     "notes": "• 4.100.121全包",
+     "full": [
+      {
+       "file": "miwear.watch.q65_v4.100.121_full_bb1b593b.bin",
+       "size": 173705914,
+       "hash": "bb1b593b",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.q65-v4.100.121-f9a7de67/miwear.watch.q65_v4.100.121_full_bb1b593b.bin"
       }
      ],
      "incrementals": []
