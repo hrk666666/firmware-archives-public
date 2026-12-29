@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-28T10:04:09+0000",
+ "generated_at": "2026-12-29T09:49:01+0000",
  "source_repo": "hrk666666/firmware-archives-public",
  "device_count": 60,
- "release_count": 132,
- "asset_count": 299,
+ "release_count": 136,
+ "asset_count": 311,
  "devices": [
   {
    "code": "mijia.watch.m69",
@@ -952,6 +952,41 @@
    "note": "官方欢迎语：Xiaomi Smart Band 11",
    "releases": [
     {
+     "version": "v4.100.215",
+     "notes": "• 欢迎使用 Xiaomi Smart Band 11，感谢您的支持。为了提升体验，我们推荐您升级至此版本。本次版本升级新增多个功能，升级资源较大，整体升级时间较长，请耐心等待。\n• 更新日志：\n• “焦点通知”支持更多接入场景，优化通知红点显示逻辑；\n• 优化游戏模式，提升使用体验；\n• 优化卡路里计算算法，监测更精准；\n• 更新 OS 4.0 应用图标；\n• 修复已知问题，增强系统稳定性，改善用户体验。",
+     "full": [
+      {
+       "file": "miwear.watch.q66cn_v4.100.215_full_6c340dca.bin",
+       "size": 66959990,
+       "hash": "6c340dca",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.q66cn-v4.100.215-382e2833/miwear.watch.q66cn_v4.100.215_full_6c340dca.bin"
+      }
+     ],
+     "incrementals": [
+      {
+       "from": "v4.100.211",
+       "file": "miwear.watch.q66cn_v4.100.215_from_v4.100.211_incremental_3743efc4.bin",
+       "size": 9097463,
+       "hash": "3743efc4",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.q66cn-v4.100.215-382e2833/miwear.watch.q66cn_v4.100.215_from_v4.100.211_incremental_3743efc4.bin"
+      },
+      {
+       "from": "v4.100.179",
+       "file": "miwear.watch.q66cn_v4.100.215_from_v4.100.179_incremental_b4af1807.bin",
+       "size": 10359815,
+       "hash": "b4af1807",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.q66cn-v4.100.215-382e2833/miwear.watch.q66cn_v4.100.215_from_v4.100.179_incremental_b4af1807.bin"
+      },
+      {
+       "from": "v4.100.139",
+       "file": "miwear.watch.q66cn_v4.100.215_from_v4.100.139_incremental_f6b8e335.bin",
+       "size": 10717410,
+       "hash": "f6b8e335",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.q66cn-v4.100.215-382e2833/miwear.watch.q66cn_v4.100.215_from_v4.100.139_incremental_f6b8e335.bin"
+      }
+     ]
+    },
+    {
      "version": "v4.100.211",
      "notes": "• 欢迎使用 Xiaomi Smart Band 11，感谢您的支持。为了提升体验，我们推荐您升级至此版本。本次版本升级新增多个功能，升级资源较大，整体升级时间较长，请耐心等待。\n• 更新日志：\n• “焦点通知”支持更多接入场景，优化通知红点显示逻辑；\n• 优化游戏模式，提升使用体验；\n• 优化卡路里计算算法，监测更精准；\n• 更新 OS 4.0 应用图标；\n• 修复已知问题，增强系统稳定性，改善用户体验。",
      "full": [
@@ -1037,6 +1072,41 @@
    "confirmed": true,
    "note": "官方欢迎语：Xiaomi Smart Band 11",
    "releases": [
+    {
+     "version": "v4.100.215",
+     "notes": "• 欢迎使用 Xiaomi Smart Band 11，感谢您的支持。为了提升体验，我们推荐您升级至此版本。本次版本升级新增多个功能，升级资源较大，整体升级时间较长，请耐心等待。\n• 更新日志：\n• “焦点通知”支持更多接入场景，优化通知红点显示逻辑；\n• 优化游戏模式，提升使用体验；\n• 优化卡路里计算算法，监测更精准；\n• 更新 OS 4.0 应用图标；\n• 修复已知问题，增强系统稳定性，改善用户体验。",
+     "full": [
+      {
+       "file": "miwear.watch.q66nfc_v4.100.215_full_6c340dca.bin",
+       "size": 66959990,
+       "hash": "6c340dca",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.q66nfc-v4.100.215-9a73b24d/miwear.watch.q66nfc_v4.100.215_full_6c340dca.bin"
+      }
+     ],
+     "incrementals": [
+      {
+       "from": "v4.100.211",
+       "file": "miwear.watch.q66nfc_v4.100.215_from_v4.100.211_incremental_2d39cf41.bin",
+       "size": 1453216,
+       "hash": "2d39cf41",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.q66nfc-v4.100.215-9a73b24d/miwear.watch.q66nfc_v4.100.215_from_v4.100.211_incremental_2d39cf41.bin"
+      },
+      {
+       "from": "v4.100.179",
+       "file": "miwear.watch.q66nfc_v4.100.215_from_v4.100.179_incremental_b4af1807.bin",
+       "size": 10359815,
+       "hash": "b4af1807",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.q66nfc-v4.100.215-9a73b24d/miwear.watch.q66nfc_v4.100.215_from_v4.100.179_incremental_b4af1807.bin"
+      },
+      {
+       "from": "v4.100.156",
+       "file": "miwear.watch.q66nfc_v4.100.215_from_v4.100.156_incremental_4524e45f.bin",
+       "size": 10689648,
+       "hash": "4524e45f",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.q66nfc-v4.100.215-9a73b24d/miwear.watch.q66nfc_v4.100.215_from_v4.100.156_incremental_4524e45f.bin"
+      }
+     ]
+    },
     {
      "version": "v4.100.211",
      "notes": "• 欢迎使用 Xiaomi Smart Band 11，感谢您的支持。为了提升体验，我们推荐您升级至此版本。本次版本升级新增多个功能，升级资源较大，整体升级时间较长，请耐心等待。\n• 更新日志：\n• “焦点通知”支持更多接入场景，优化通知红点显示逻辑；\n• 优化游戏模式，提升使用体验；\n• 优化卡路里计算算法，监测更精准；\n• 更新 OS 4.0 应用图标；\n• 修复已知问题，增强系统稳定性，改善用户体验。",
@@ -2748,6 +2818,34 @@
    "note": "",
    "releases": [
     {
+     "version": "v4.113.084",
+     "notes": "• 欢迎使用Xiaomi Watch S5 eSIM 46mm，感谢您的支持！本次更新带来了小米澎湃OS 4.0 新的体验，我们强烈推荐您升级此版本。本次版本升级新增多个功能，升级资源较大，整体升级时间较长，请耐心等待。\n• 更新日志：\n• 活力圆环全新升级。\n• 新增 Siri 互联功能，连接 iPhone 后可直接唤起 Siri 语音对话。\n• 新增 iPhone 快捷指令，连接 iPhone 后可一键操控手表，快速开关勿扰、省电、抬腕亮屏，或一键启动运动。\n• 新增健康摘要应用。\n• 车互联新增支持澎程系列车型。\n• 新增喝彩模式。\n• 支付宝新增免确认支付功能。",
+     "full": [
+      {
+       "file": "miwear.watch.p62lte_v4.113.084_full_e6b2d0dd.bin",
+       "size": 310642416,
+       "hash": "e6b2d0dd",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.p62lte-v4.113.084-8c25c071/miwear.watch.p62lte_v4.113.084_full_e6b2d0dd.bin"
+      }
+     ],
+     "incrementals": [
+      {
+       "from": "v4.113.071",
+       "file": "miwear.watch.p62lte_v4.113.084_from_v4.113.071_incremental_5736a16c.bin",
+       "size": 18607344,
+       "hash": "5736a16c",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.p62lte-v4.113.084-8c25c071/miwear.watch.p62lte_v4.113.084_from_v4.113.071_incremental_5736a16c.bin"
+      },
+      {
+       "from": "v3.112.036",
+       "file": "miwear.watch.p62lte_v4.113.084_from_v3.112.036_incremental_c667aaec.bin",
+       "size": 189542072,
+       "hash": "c667aaec",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.p62lte-v4.113.084-8c25c071/miwear.watch.p62lte_v4.113.084_from_v3.112.036_incremental_c667aaec.bin"
+      }
+     ]
+    },
+    {
      "version": "v4.113.071",
      "notes": "• 欢迎使用Xiaomi Watch S5 eSIM 46mm，感谢您的支持！本次更新带来了小米澎湃OS 4.0 新的体验，我们强烈推荐您升级此版本。本次版本升级新增多个功能，升级资源较大，整体升级时间较长，请耐心等待。\n• 更新日志：\n• 活力圆环全新升级。\n• 新增 Siri 互联功能，连接 iPhone 后可直接唤起 Siri 语音对话。\n• 新增 iPhone 快捷指令，连接 iPhone 后可一键操控手表，快速开关勿扰、省电、抬腕亮屏，或一键启动运动。\n• 新增健康摘要应用。\n• 车互联新增支持澎程系列车型。\n• 新增喝彩模式。\n• 支付宝新增免确认支付功能。",
      "full": [
@@ -2852,6 +2950,19 @@
    "confirmed": true,
    "note": "",
    "releases": [
+    {
+     "version": "v4.103.084",
+     "notes": "• 欢迎使用Xiaomi Watch S5 46mm，感谢您的支持！本次更新带来了小米澎湃OS 4.0 新的体验，我们强烈推荐您升级此版本。本次版本升级新增多个功能，升级资源较大，整体升级时间较长，请耐心等待。\n• 更新日志：\n• 活力圆环全新升级。\n• 新增 Siri 互联功能，连接 iPhone 后可直接唤起 Siri 语音对话。\n• 新增 iPhone 快捷指令，连接 iPhone 后可一键操控手表，快速开关勿扰、省电、抬腕亮屏，或一键启动运动。\n• 新增健康摘要应用。\n• 车互联新增支持澎程系列车型。\n• 新增喝彩模式。\n• 支付宝新增免确认支付功能。",
+     "full": [
+      {
+       "file": "miwear.watch.p62_v4.103.084_full_b0978f9b.bin",
+       "size": 307412445,
+       "hash": "b0978f9b",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.p62-v4.103.084-f274fa0d/miwear.watch.p62_v4.103.084_full_b0978f9b.bin"
+      }
+     ],
+     "incrementals": []
+    },
     {
      "version": "v4.103.055",
      "notes": "• 欢迎使用Xiaomi Watch S5 46mm，感谢您的支持！本次更新带来了小米澎湃OS 4.0 新的体验，我们强烈推荐您升级此版本。本次版本升级新增多个功能，升级资源较大，整体升级时间较长，请耐心等待。\n• 更新日志：\n• 活力圆环全新升级。\n• 新增 Siri 互联功能，连接 iPhone 后可直接唤起 Siri 语音对话。\n• 新增 iPhone 快捷指令，连接 iPhone 后可一键操控手表，快速开关勿扰、省电、抬腕亮屏，或一键启动运动。\n• 新增健康摘要应用。\n• 车互联新增支持澎程系列车型。\n• 新增喝彩模式。\n• 支付宝新增免确认支付功能。",
