@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-29T09:49:01+0000",
+ "generated_at": "2026-12-30T09:40:07+0000",
  "source_repo": "hrk666666/firmware-archives-public",
  "device_count": 60,
- "release_count": 136,
- "asset_count": 311,
+ "release_count": 137,
+ "asset_count": 312,
  "devices": [
   {
    "code": "mijia.watch.m69",
@@ -1198,6 +1198,20 @@
    "confirmed": true,
    "note": "官方欢迎语：Xiaomi Smart Band 11",
    "releases": [
+    {
+     "version": "v4.100.215",
+     "notes": "• 欢迎使用 Xiaomi Smart Band 11，感谢您的支持。为了提升体验，我们推荐您升级至此版本。本次版本升级新增多个功能，升级资源较大，整体升级时间较长，请耐心等待。\n• 更新日志：\n• “焦点通知”支持更多接入场景，优化通知红点显示逻辑；\n• 优化游戏模式，提升使用体验；\n• 优化卡路里计算算法，监测更精准；\n• 更新 OS 4.0 应用图标；\n• 修复已知问题，增强系统稳定性，改善用户体验。",
+     "full": [],
+     "incrementals": [
+      {
+       "from": "v4.100.139",
+       "file": "miwear.watch.q66tc_v4.100.215_from_v4.100.139_incremental_f6b8e335.bin",
+       "size": 10717410,
+       "hash": "f6b8e335",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.q66tc-v4.100.215-dc79cb0d/miwear.watch.q66tc_v4.100.215_from_v4.100.139_incremental_f6b8e335.bin"
+      }
+     ]
+    },
     {
      "version": "v4.100.211",
      "notes": "• 欢迎使用 Xiaomi Smart Band 11，感谢您的支持。为了提升体验，我们推荐您升级至此版本。本次版本升级新增多个功能，升级资源较大，整体升级时间较长，请耐心等待。\n• 更新日志：\n• “焦点通知”支持更多接入场景，优化通知红点显示逻辑；\n• 优化游戏模式，提升使用体验；\n• 优化卡路里计算算法，监测更精准；\n• 更新 OS 4.0 应用图标；\n• 修复已知问题，增强系统稳定性，改善用户体验。",
