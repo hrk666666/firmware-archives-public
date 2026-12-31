@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30T09:40:07+0000",
+ "generated_at": "2026-12-31T09:41:05+0000",
  "source_repo": "hrk666666/firmware-archives-public",
- "device_count": 60,
- "release_count": 137,
- "asset_count": 312,
+ "device_count": 61,
+ "release_count": 139,
+ "asset_count": 315,
  "devices": [
   {
    "code": "mijia.watch.m69",
@@ -3251,6 +3251,19 @@
    "note": "未知设备（未在对照表）",
    "releases": [
     {
+     "version": "v4.100.133",
+     "notes": "• 4.100.133全包",
+     "full": [
+      {
+       "file": "miwear.watch.q65_v4.100.133_full_d3e0a75a.bin",
+       "size": 169684683,
+       "hash": "d3e0a75a",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.q65-v4.100.133-c040cb4a/miwear.watch.q65_v4.100.133_full_d3e0a75a.bin"
+      }
+     ],
+     "incrementals": []
+    },
+    {
      "version": "v4.100.121",
      "notes": "• 4.100.121全包",
      "full": [
@@ -3262,6 +3275,36 @@
       }
      ],
      "incrementals": []
+    }
+   ]
+  },
+  {
+   "code": "miwear.watch.q66gl",
+   "name": "miwear.watch.q66gl",
+   "category": "other",
+   "confirmed": false,
+   "note": "未知设备（未在对照表）",
+   "releases": [
+    {
+     "version": "v4.200.086",
+     "notes": "• 欢迎使用 Xiaomi Smart Band 11，感谢您的支持。为了提升体验，我们推荐您升级至此版本。本次版本升级新增多个功能，升级资源较大，整体升级时间较长，请耐心等待。\n• 更新日志：\n• 修复已知问题，增强系统稳定性，改善用户体验。",
+     "full": [
+      {
+       "file": "miwear.watch.q66gl_v4.200.086_full_9b9c9726.bin",
+       "size": 66574955,
+       "hash": "9b9c9726",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.q66gl-v4.200.086-5b4d0ebb/miwear.watch.q66gl_v4.200.086_full_9b9c9726.bin"
+      }
+     ],
+     "incrementals": [
+      {
+       "from": "v4.200.055",
+       "file": "miwear.watch.q66gl_v4.200.086_from_v4.200.055_incremental_66a48eeb.bin",
+       "size": 7981499,
+       "hash": "66a48eeb",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.q66gl-v4.200.086-5b4d0ebb/miwear.watch.q66gl_v4.200.086_from_v4.200.055_incremental_66a48eeb.bin"
+      }
+     ]
     }
    ]
   },
