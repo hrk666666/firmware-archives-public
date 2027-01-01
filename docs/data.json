@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-31T09:41:05+0000",
+ "generated_at": "2027-01-01T09:58:38+0000",
  "source_repo": "hrk666666/firmware-archives-public",
- "device_count": 61,
- "release_count": 139,
- "asset_count": 315,
+ "device_count": 69,
+ "release_count": 147,
+ "asset_count": 324,
  "devices": [
   {
    "code": "mijia.watch.m69",
@@ -3106,6 +3106,58 @@
    ]
   },
   {
+   "code": "miwear.watch.o66gl",
+   "name": "Xiaomi Smart Band 10",
+   "category": "band",
+   "confirmed": false,
+   "note": "来源：OronBox 设备目录（codename o66）",
+   "releases": [
+    {
+     "version": "v3.2.7",
+     "notes": "• 歡迎使用 Xiaomi Smart Band 10，感謝您的支持。為了提升體驗，我們推薦您升級至此版本。本次版本升級新增多個功能，升級資源較大，整體升級時間較長，請耐心等待。\n• 最佳化泳池游泳模式及心率文案，提升資料準確度；\n• 預裝應用管理最佳化，可以根據自己的需求，選擇隱藏不常用的預裝應用程式，讓裝置桌面更加簡潔；\n• 全新升級步頻配速演算法 2.0 版本，新演算法考慮了更多運動因素，透過更科學的資料回饋，幫助您更佳地規劃和調整運動訓練計畫，提升運動效果；\n• 修復已知問題。",
+     "full": [
+      {
+       "file": "miwear.watch.o66gl_v3.2.7_full_6c0e88e2.bin",
+       "size": 52727815,
+       "hash": "6c0e88e2",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.o66gl-v3.2.7-08609e26/miwear.watch.o66gl_v3.2.7_full_6c0e88e2.bin"
+      }
+     ],
+     "incrementals": []
+    }
+   ]
+  },
+  {
+   "code": "miwear.watch.o66gln",
+   "name": "Xiaomi Smart Band 10 NFC",
+   "category": "band",
+   "confirmed": false,
+   "note": "来源：OronBox 设备目录（codename o66nfc）",
+   "releases": [
+    {
+     "version": "v3.2.7",
+     "notes": "• 歡迎使用 Xiaomi Smart Band 10，感謝您的支持。為了提升體驗，我們推薦您升級至此版本。本次版本升級新增多個功能，升級資源較大，整體升級時間較長，請耐心等待。\n• 最佳化泳池游泳模式及心率文案，提升資料準確度；\n• 預裝應用管理最佳化，可以根據自己的需求，選擇隱藏不常用的預裝應用程式，讓裝置桌面更加簡潔；\n• 全新升級步頻配速演算法 2.0 版本，新演算法考慮了更多運動因素，透過更科學的資料回饋，幫助您更佳地規劃和調整運動訓練計畫，提升運動效果；\n• 修復已知問題。",
+     "full": [
+      {
+       "file": "miwear.watch.o66gln_v3.2.7_full_6c0e88e2.bin",
+       "size": 52727815,
+       "hash": "6c0e88e2",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.o66gln-v3.2.7-d55c8c06/miwear.watch.o66gln_v3.2.7_full_6c0e88e2.bin"
+      }
+     ],
+     "incrementals": [
+      {
+       "from": "v2.1.71",
+       "file": "miwear.watch.o66gln_v3.2.7_from_v2.1.71_incremental_ce72253a.bin",
+       "size": 25345975,
+       "hash": "ce72253a",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.o66gln-v3.2.7-d55c8c06/miwear.watch.o66gln_v3.2.7_from_v2.1.71_incremental_ce72253a.bin"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "code": "miwear.watch.m66gl",
    "name": "Xiaomi Smart Band 8",
    "category": "band",
@@ -3158,6 +3210,72 @@
    ]
   },
   {
+   "code": "miwear.watch.n69gl",
+   "name": "Xiaomi Smart Band 9 Active",
+   "category": "band",
+   "confirmed": false,
+   "note": "来源：OronBox 设备目录（codename n69）",
+   "releases": [
+    {
+     "version": "v2.3.151",
+     "notes": "歡迎使用 Xiaomi 手環 9 活力版，感謝您的支持。為了最佳化裝置體驗，我們強烈建議您升級到此版本。\n更新日誌：\n修改來電顯示問題",
+     "full": [
+      {
+       "file": "miwear.watch.n69gl_v2.3.151_full_22f3788a.bin",
+       "size": 1843855,
+       "hash": "22f3788a",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.n69gl-v2.3.151-50c3c8de/miwear.watch.n69gl_v2.3.151_full_22f3788a.bin"
+      }
+     ],
+     "incrementals": []
+    }
+   ]
+  },
+  {
+   "code": "miwear.watch.p65gln",
+   "name": "REDMI Watch 6",
+   "category": "watch",
+   "confirmed": false,
+   "note": "来源：OronBox 设备目录（codename p65）",
+   "releases": [
+    {
+     "version": "v3.200.087",
+     "notes": "• 歡迎使用 REDMI Watch 6 NFC，感謝您的支持。為了讓您享受更卓越的體驗，我們推薦您升級至此版本。\n• 更新日誌：\n• 最佳化系統穩定性，修復其他已知問題",
+     "full": [
+      {
+       "file": "miwear.watch.p65gln_v3.200.087_full_9300a335.bin",
+       "size": 108116134,
+       "hash": "9300a335",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.p65gln-v3.200.087-423c2e26/miwear.watch.p65gln_v3.200.087_full_9300a335.bin"
+      }
+     ],
+     "incrementals": []
+    }
+   ]
+  },
+  {
+   "code": "miwear.watch.p65gl",
+   "name": "REDMI Watch 6",
+   "category": "watch",
+   "confirmed": false,
+   "note": "来源：OronBox 设备目录（codename p65）",
+   "releases": [
+    {
+     "version": "v3.200.087",
+     "notes": "• 欢迎使用 REDMI Watch 6，感谢您的支持。为了让您享受更卓越的体验，我们推荐您升级至此版本。\n• 更新日志：\n• 优化系统稳定性，修复其他已知问题",
+     "full": [
+      {
+       "file": "miwear.watch.p65gl_v3.200.087_full_9300a335.bin",
+       "size": 108116134,
+       "hash": "9300a335",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.p65gl-v3.200.087-ae7b2f9e/miwear.watch.p65gl_v3.200.087_full_9300a335.bin"
+      }
+     ],
+     "incrementals": []
+    }
+   ]
+  },
+  {
    "code": "mijia.watch.n60",
    "name": "mijia.watch.n60",
    "category": "other",
@@ -3173,6 +3291,28 @@
        "size": 65852438,
        "hash": "33dd95a5",
        "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-mijia.watch.n60-v1.3.0-018dd6f5/mijia.watch.n60_v1.3.0_full_33dd95a5.bin"
+      }
+     ],
+     "incrementals": []
+    }
+   ]
+  },
+  {
+   "code": "miwear.watch.p67gl",
+   "name": "miwear.watch.p67gl",
+   "category": "other",
+   "confirmed": false,
+   "note": "未知设备（未在对照表）",
+   "releases": [
+    {
+     "version": "v3.201.026",
+     "notes": "• 欢迎使用小米手环10 Pro，感谢您的支持！为了一些必要的设备体验优化，我们强烈推荐您升级此版本。\n• 优化了部分文案。\n• 运动结束提醒现已支持所有运动类型。\n• 优化心率监测准确性及睡眠 HRV 功耗。\n• 新增支持垂腕时通知设置，针对消息通知做相应隐私保护。\n• 提升手环解锁 HyperOS 手机的安全性。\n• 修复了部分已知 BUG 问题。",
+     "full": [
+      {
+       "file": "miwear.watch.p67gl_v3.201.026_full_0cced8fc.bin",
+       "size": 70729723,
+       "hash": "0cced8fc",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.p67gl-v3.201.026-a9cc8b42/miwear.watch.p67gl_v3.201.026_full_0cced8fc.bin"
       }
      ],
      "incrementals": []
@@ -3244,6 +3384,28 @@
    ]
   },
   {
+   "code": "miwear.watch.q63gl",
+   "name": "miwear.watch.q63gl",
+   "category": "other",
+   "confirmed": false,
+   "note": "未知设备（未在对照表）",
+   "releases": [
+    {
+     "version": "v4.201.050",
+     "notes": "• 欢迎使用 Xiaomi Watch S5 41mm，感谢您的支持与信赖。为了让您享受更卓越的体验，我们诚挚推荐您升级至最新版本。升级可能需要较长时间，请您耐心等待。\n• 新增“Google Wallet”，支持绑定银行卡，支付方式更丰富；\n• 新增压力萌宠表盘，支持表盘快传：萌宠表盘随心切换，表盘传输更高效；\n• 新增 App 自定义提醒振动效果：自由设置各类提醒的振动样式，手表提醒更具个性化；\n• 配对 iPhone 时，可支持表端唤醒手机 Siri 和快捷指令，跨设备体验更便捷；\n• 新增塞尔维亚语、克罗地亚语，持续拓展多语言服务能力，覆盖更多地区用户；\n• 修复已知问题，运行稳定性全面提升，使用体验更流畅可靠。",
+     "full": [
+      {
+       "file": "miwear.watch.q63gl_v4.201.050_full_521f0c96.bin",
+       "size": 384465709,
+       "hash": "521f0c96",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.q63gl-v4.201.050-6d0cf05c/miwear.watch.q63gl_v4.201.050_full_521f0c96.bin"
+      }
+     ],
+     "incrementals": []
+    }
+   ]
+  },
+  {
    "code": "miwear.watch.q65",
    "name": "miwear.watch.q65",
    "category": "other",
@@ -3305,6 +3467,28 @@
        "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.q66gl-v4.200.086-5b4d0ebb/miwear.watch.q66gl_v4.200.086_from_v4.200.055_incremental_66a48eeb.bin"
       }
      ]
+    }
+   ]
+  },
+  {
+   "code": "miwear.watch.q66gln",
+   "name": "miwear.watch.q66gln",
+   "category": "other",
+   "confirmed": false,
+   "note": "未知设备（未在对照表）",
+   "releases": [
+    {
+     "version": "v4.200.086",
+     "notes": "• 歡迎使用 Xiaomi Smart Band 11，感謝您的支持。為了提升體驗，我們推薦您升級至此版本。本次版本升級新增多個功能，升級資源較大，整體升級時間較長，請耐心等待。\n• 更新日誌：\n• 修復已知問題，增強系統穩定性，改善用戶體驗。",
+     "full": [
+      {
+       "file": "miwear.watch.q66gln_v4.200.086_full_9b9c9726.bin",
+       "size": 66574955,
+       "hash": "9b9c9726",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.q66gln-v4.200.086-0ec23dbb/miwear.watch.q66gln_v4.200.086_full_9b9c9726.bin"
+      }
+     ],
+     "incrementals": []
     }
    ]
   },
