@@ -1,9 +1,9 @@
 {
- "generated_at": "2027-01-01T09:58:38+0000",
+ "generated_at": "2027-01-02T09:26:53+0000",
  "source_repo": "hrk666666/firmware-archives-public",
- "device_count": 69,
- "release_count": 147,
- "asset_count": 324,
+ "device_count": 70,
+ "release_count": 148,
+ "asset_count": 325,
  "devices": [
   {
    "code": "mijia.watch.m69",
@@ -3225,6 +3225,28 @@
        "size": 1843855,
        "hash": "22f3788a",
        "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.n69gl-v2.3.151-50c3c8de/miwear.watch.n69gl_v2.3.151_full_22f3788a.bin"
+      }
+     ],
+     "incrementals": []
+    }
+   ]
+  },
+  {
+   "code": "miwear.watch.o65w",
+   "name": "REDMI Watch 5",
+   "category": "watch",
+   "confirmed": false,
+   "note": "来源：OronBox 设备目录（codename o65）",
+   "releases": [
+    {
+     "version": "v2.2.111",
+     "notes": "• 歡迎使用 REDMI Watch 5，感謝您的支持！為了一些必要的裝置體驗最佳化，我們強烈推薦您升級此版本。\n• 更新日誌：\n• 修復手錶進入與退出超長續航模式後，偶發無法接聽電話的問題。\n• 修復偶發沒有睡眠資料的問題。\n• 修復其他已知問題，優化使用體驗。",
+     "full": [
+      {
+       "file": "miwear.watch.o65w_v2.2.111_full_fea6a21d.bin",
+       "size": 92224260,
+       "hash": "fea6a21d",
+       "url": "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.o65w-v2.2.111-e8fd0877/miwear.watch.o65w_v2.2.111_full_fea6a21d.bin"
       }
      ],
      "incrementals": []
